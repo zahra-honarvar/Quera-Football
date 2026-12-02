@@ -77,7 +77,7 @@ In this phase, we leveraged statistical analysis to uncover insights and address
 
 In this pivotal phase, we harnessed the power of machine learning techniques to tackle three critical questions:
 
-1. Predicting Player Market Value 
+1. Predicting Player Market Value  
 2. Player Post Classification
 3. Player Similarity Clustering
 ## Authors
